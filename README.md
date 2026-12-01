@@ -1,10 +1,10 @@
+
+
 # Weather Forecast App
 
 **Author(s): Kao, Yun-Ting
 
 ---
-
-## Project plan
 
 ### Project idea
 
@@ -17,17 +17,17 @@ A weather web application where the user types in a city and instantly sees the 
 * Draw a temperature forecast chart that the user can switch between line, bar and pie
 * Show friendly error and warning pop-ups when the input is empty or the data cannot be fetched
 
-### Wireframe / sketch
+<img width="1152" height="648" alt="weather_app" src="https://github.com/user-attachments/assets/607a3b14-e089-4a3d-b252-d814c37f0c2e" />
 
 
 
----
+
 
 ## Web links
 
-* Published application: [Add your GitHub Pages URL here](https://yourusername.github.io/your-repository/)
-* GitHub repository: [Add your repository URL here](https://github.com/yourusername/your-repository)
-* Project video presentation: [Add your video URL here](https://example.com/)
+* Published application:
+* GitHub repository:
+* Project video presentation:
 
 ---
 
@@ -44,6 +44,9 @@ Main features:
 * Animated weather card and a short "cloud crew" message when searching
 
 ---
+## Sketch/Wireframe
+<img width="1152" height="648" alt="weather_app" src="https://github.com/user-attachments/assets/16496a2e-3def-42e2-8802-40fb2e34e4ff" />
+
 
 ## Technologies
 
@@ -81,7 +84,8 @@ Main features:
 
 ## Screenshots
 
-[Add at least one screenshot of your working application here, for example: `![Screenshot](images/screenshot.png)`]
+<img width="1055" height="862" alt="Screenshot_weather_app" src="https://github.com/user-attachments/assets/b6eeb2f2-4d1e-43cf-b104-7a31ed271aa8" />
+
 
 ---
 
@@ -99,12 +103,12 @@ Main features:
 
 *Write this part in your own words.*
 
-* **What did I succeed in?** [...]
-* **What was challenging?** [...]
-* **What would I improve if I had more time?** [...]
-* **What did I learn about HTML, CSS, JavaScript and DOM scripting?** [...]
-* **What remained unclear or what would I like to learn more about?** [...]
-* **My self-assessed project grade:** [xx]/10 points
+* **What did I succeed in?** [I succeed in using api to fetch a whole live weather information and weather chart.]
+* **What was challenging?** [It was a bit challenging of thinking of which external libraries functions to disply and how to use them in right places.]
+* **What would I improve if I had more time?** [If I have more time and more knowleges of the front end  design, I will want to build more interactions with users and make the background more colorful and nicer.]
+* **What did I learn about HTML, CSS, JavaScript and DOM scripting?** [I learned what each one responsible for and how to cooperate them altogether.]
+* **What remained unclear or what would I like to learn more about?** [If I have more time for the lessons, I will like to have more solid foundation of how the structure of HTML build and the logics behind.]
+* **My self-assessed project grade:** [9]/10 points
 
 ---
 
@@ -117,7 +121,7 @@ Main features:
 * [SweetAlert2](https://sweetalert2.github.io/)
 * [Animate.css](https://animate.style/)
 * AI tool used: Claude (Anthropic)
-  * How the tool was used: [Adjust to what is true for you, for example: to review my code, explain how the libraries and functions work, suggest improvements, and help prepare my presentation script and this README.]
+  * How the tool was used: [I fed some prompts for Claude, for example: to review my code, explain how the libraries and functions work, suggest improvements, and help edit my presentation script and README.]
 
 ---
 
