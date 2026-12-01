@@ -17,16 +17,11 @@ A weather web application where the user types in a city and instantly sees the 
 * Draw a temperature forecast chart that the user can switch between line, bar and pie
 * Show friendly error and warning pop-ups when the input is empty or the data cannot be fetched
 
-<img width="1152" height="648" alt="weather_app" src="https://github.com/user-attachments/assets/607a3b14-e089-4a3d-b252-d814c37f0c2e" />
-
-
-
-
 
 ## Web links
 
 * Published application:
-* GitHub repository:
+* GitHub repository:https://github.com/yunting8482/Web_development-Front-End-_project03.git
 * Project video presentation:
 
 ---
