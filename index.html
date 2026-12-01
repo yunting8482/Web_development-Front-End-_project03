@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Weather chart – OpenWeatherMap</title>
+
+    <!-- External library for animations: Animate.css (CSS only) -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/animate.css@4.1.1/animate.min.css">
+
+    <style>
+        body {
+            font-family: system-ui, sans-serif;
+            max-width: 720px;
+            margin: 2rem auto;
+            padding: 0 1rem;
+            color: #1f2933;
+        }
+
+        .controls {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 0.5rem;
+            align-items: center;
+            margin-bottom: 1rem;
+        }
+
+        /* Current weather card */
+        #currentWeather {
+            display: none;
+            margin: 1rem 0;
+            padding: 1rem 1.25rem;
+            border-left: 6px solid #4bc0c0;
+            background: #f2f7f7;
+            border-radius: 4px;
+        }
+
+        #currentWeather.cold { border-left-color: #3b82f6; }
+        #currentWeather.warm { border-left-color: #f59e0b; }
+
+        #currentWeather h2 { margin: 0 0 0.25rem; font-size: 1.1rem; }
+        #currentTemp { margin: 0; font-size: 2.2rem; font-weight: 700; }
+        #currentDesc { margin: 0.25rem 0 0; text-transform: capitalize; }
+
+        #saaYllatys { margin: 0.5rem 0; }
+
+        canvas { max-width: 100%; }
+    </style>
+</head>
+
+<body>
+    <h1>Weather Forecast</h1>
+    <p>The weather app below uses Chart.js to draw temperature charts.</p>
+
+    <div class="controls">
+        <label for="kaupunki">City:</label>
+        <input type="text" id="kaupunki" value="Helsinki" />
+        <button id="haeSaaPainike">Get weather</button>
+
+        <label for="chartType">Chart type:</label>
+        <select id="chartType">
+            <option value="line">Line</option>
+            <option value="bar">Bar</option>
+            <option value="pie">Pie</option>
+        </select>
+    </div>
+
+    <p id="saaYllatys" style="display: none;">&#9729; The cloud crew is checking the weather!</p>
+
+    <!-- Filled in by jQuery after the Axios request -->
+    <div id="currentWeather">
+        <h2 id="currentCity"></h2>
+        <p id="currentTemp"></p>
+        <p id="currentDesc"></p>
+    </div>
+
+    <canvas id="tempChart" width="400" height="200"></canvas>
+
+    <!-- Libraries (load them before script.js) -->
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/axios/dist/axios.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <!-- SweetAlert2: nicer pop-ups instead of alert() -->
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+
+    <!-- Load the script from script.js. -->
+    <script src="script.js"></script>
+</body>
+
+</html>
