@@ -1,6 +1,6 @@
 # Weather Forecast App
 
-**Author(s):** [Write your name here]
+**Author(s): Kao, Yun-Ting
 
 ---
 
@@ -19,7 +19,7 @@ A weather web application where the user types in a city and instantly sees the 
 
 ### Wireframe / sketch
 
-[Add an image of your wireframe here, for example: `![Wireframe](images/wireframe.png)`]
+
 
 ---
 
@@ -92,15 +92,6 @@ Main features:
 * The pie chart is not well suited for temperatures, especially below-zero values.
 * The times in the chart labels come from the API as UTC and are not converted to the city's local time.
 * The app needs an internet connection and a valid, activated API key.
-
----
-
-## Division of work
-
-*Complete this section only if you worked in a pair. Otherwise delete it.*
-
-* Author 1: ...
-* Author 2: ...
 
 ---
 
