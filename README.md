@@ -20,9 +20,9 @@ A weather web application where the user types in a city and instantly sees the 
 
 ## Web links
 
-* Published application:
+* Published application:https://yunting8482.github.io/Web_development-Front-End-_project03/
 * GitHub repository:https://github.com/yunting8482/Web_development-Front-End-_project03.git
-* Project video presentation:
+* Project video presentation:https://video.laurea.fi/media/Kaltura+Capture+recording+-+December+1st+2026%2C+2%3A32%3A17+pm/0_tbv6ge2o
 
 ---
 
